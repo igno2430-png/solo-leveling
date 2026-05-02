@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Solo Leveling</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+        }
+
+        /* MENÚ */
+        nav {
+            background-color: #111;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: purple;
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 50px;
+            min-height: 100vh;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: violet;
+        }
+
+        /* TARJETAS DE PERSONAJES */
+        .personajes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 20px;
+            width: 250px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* BOTÓN */
+        button {
+            padding: 10px 20px;
+            background: purple;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+        }
+
+body {
+    background-image: url("solo.jpg"); 
+    background-size: cover;      
+    background-position: center;  
+    background-repeat: no-repeat; 
+}
+
+        
+    </style>
+ </head>
+
+ <body>
+
+<!-- MENÚ -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#personajes">Personajes</a>
+    <a href="#historia">Historia</a>
+    <a href="#temporadas">Temporadas</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio">
+    <h1>Solo Leveling</h1>
+    <p style="text-align:center; font-size:20px;">
+        Bienvenido a la página de Solo Leveling. Aquí encontrarás información
+        sobre los personajes, la historia y las temporadas del anime.
+    </p>
+</section>
+
+<!-- PERSONAJES -->
+<section id="personajes">
+    <h2>Personajes</h2>
+
+    <div class="personajes">
+
+        <div class="card">
+            <img src="solo 2.jpg">
+            <h3>Sung Jin-Woo</h3>
+            <p>
+                Era el cazador más débil, pero tras obtener un sistema especial,
+                se convierte en el cazador más poderoso.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="Cha Hae-In.jpg" style="height:300px;">
+            <h3>Cha Hae-In</h3>
+            <p>
+                Una cazadora de rango S muy fuerte, conocida por su gran habilidad
+                con la espada y su sensibilidad al mana.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="descarga.jpg">
+            <h3>Go Gun-Hee</h3>
+            <p>
+                Presidente de la asociación de cazadores, apoya a Jin-Woo
+                y reconoce su gran potencial.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia">
+    <h2>Historia del Anime</h2>
+
+    <p style="font-size:18px; text-align:center; max-width:800px; margin:auto;">
+        La historia de Solo Leveling se desarrolla en un mundo donde han aparecido portales
+        que conectan con mazmorras llenas de monstruos. Los humanos con habilidades especiales,
+        llamados cazadores, deben entrar en estas mazmorras para derrotarlos.
+        <br><br>
+        Sung Jin-Woo era conocido como el cazador más débil de todos, hasta que un día
+        sobrevive a una mazmorra mortal y obtiene un misterioso sistema que le permite subir de nivel.
+        A partir de ese momento, comienza su camino para convertirse en el más fuerte.
+    </p>
+
+</section>
+
+<!-- TEMPORADAS -->
+<section id="temporadas">
+    <h2>Temporadas y Episodios</h2>
+
+    <p style="text-align:center; font-size:20px;">
+        📺 Temporadas: 1 (confirmada actualmente)<br><br>
+        🎬 Episodios: 12 episodios en la primera temporada
+    </p>
+
+    <div style="text-align:center; margin-top:30px;">
+        <button onclick="alert('¡Gracias por visitar la página de Solo Leveling!')">
+            Ver más
+        </button>
+    </div>
+
+</section>
+
+</body>
+</html>
